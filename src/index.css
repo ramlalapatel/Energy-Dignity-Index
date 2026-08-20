@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Fraunces', Georgia, serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0F1729;
+    color: #EDEEF2;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-math {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Custom glow and accent shadows */
+.glow-gold {
+  box-shadow: 0 0 25px rgba(242, 183, 5, 0.35), 0 0 60px rgba(242, 183, 5, 0.15);
+}
+
+.glow-gold-subtle {
+  box-shadow: 0 0 15px rgba(242, 183, 5, 0.2);
+}
+
+.glow-ember {
+  box-shadow: 0 0 25px rgba(196, 98, 45, 0.35), 0 0 60px rgba(196, 98, 45, 0.15);
+}
+
+.glow-ember-subtle {
+  box-shadow: 0 0 15px rgba(196, 98, 45, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F1729;
+}
+::-webkit-scrollbar-thumb {
+  background: #1D2846;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2D3D69;
+}
+

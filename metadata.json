@@ -1,0 +1,6 @@
+{
+  "name": "Energy Dignity Index",
+  "description": "A software model comparing the welfare value of rural electrification against a traded carbon credit using capability curves and distributional inequality weighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
